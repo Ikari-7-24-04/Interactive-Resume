@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>RPG Resume — Interactive</title>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="game-wrap">
+  <header>
+    <div class="left-ui">
+    <button id="fullResBtn">📜 View Resume</button>
+    <button id="resetBtn">♻ Reset</button>
+    </div>
+
+    <div class="title">
+      <div class="logo">CV</div>
+      <div>
+        <strong style="font-size:16px">Loi John Conol — Interactive Resume</strong>
+        <div class="small">Explore to discover skills, experience, and projects</div>
+      </div>
+    </div>
+
+    <div class="hud">
+      <div class="badge-slot">
+        <div style="font-size:13px">Badges:</div>
+        <div id="badgeList" style="display:flex;gap:6px;"></div>
+      </div>
+      <div style="font-size:13px;color:#9fb7e3">Use WASD / Arrows to move • Click Nodes</div>
+    </div>
+  </header>
+
+  <div class="viewport" id="viewport">
+    <div class="map" id="map"></div>
+    <div id="player" aria-hidden="true">🙂</div>
+
+    
+    <div class="controls" id="controls">
+      <div class="btn" data-dir="up">↑</div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <div class="btn" data-dir="left">←</div>
+        <div class="btn" data-dir="down">↓</div>
+        <div class="btn" data-dir="right">→</div>
+      </div>
+    </div>
+  </div>
+
+  
+</div>
+
+
+<div id="modal" class="modal" role="dialog" aria-hidden="true">
+  <div class="card" role="document">
+    <button class="close" id="modalClose">✕</button>
+    <h2 id="modalTitle">Section</h2>
+    <div class="card-content">
+      <div id="modalBody"></div>
+      <aside class="sidebox">
+        <strong>Quick facts</strong>
+        <div id="modalSide" class="side-content"></div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
